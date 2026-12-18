@@ -1,0 +1,6 @@
+{
+  "name": "اختبارات عربية",
+  "description": "اختبر معلوماتك، اكتشف شخصيتك، وتحدَّ أصدقاءك! تطبيق اختبارات عربية تفاعلي للمعلومات العامة، اللهجات، اختبارات الشخصية، كرة القدم، وتحدي السرعة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
